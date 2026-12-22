@@ -198,6 +198,12 @@ html{scroll-behavior:smooth}
 .rodape .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center}
 .rodape .logo{width:150px}
 @media (max-width:900px){.captura{grid-template-columns:minmax(0,1fr)}}
+.atualizacao{padding:2.2rem 0 0}
+.atualizacao .caixa{border:1px solid #4875B7;border-left-width:6px;border-radius:16px;padding:1.5rem 1.7rem;background:#fff}
+.atualizacao .rotulo{margin:0 0 .4rem;font-size:.82rem;font-weight:700;color:#4875B7}
+.atualizacao h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.8rem)}
+.atualizacao p{margin:0 0 .7rem;max-width:80ch}
+.atualizacao p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -219,12 +225,22 @@ html{scroll-behavior:smooth}
     </section>
   </div>
 
+  <!-- ATUALIZAÇÃO -->
+  <section class="atualizacao" aria-label="Atualização de 22/12/2026">
+    <div class="container"><div class="caixa">
+      <p class="rotulo">Atualização de 22/12/2026</p>
+      <h2>PIS e Cofins vão até 28 de fevereiro.</h2>
+      <p>Em 21/12/2026, o Ministro Dias Toffoli, do STF, homologou o acordo que mantém PIS e Cofins até 28/02/2027. A IN 2.356 saiu antes disso, escrita para o fim das duas contribuições em 31/12/2026, e continua com vigência em 1º/01/2027.</p>
+      <p>Até 22/12/2026 não localizamos ato da Receita que diga como fica a retenção de PIS e Cofins em janeiro e fevereiro. <b>Antes de desligar os 4,65%, confirme a data com a sua contabilidade.</b> As regras de imposto de renda desta página não dependem dessa decisão.</p>
+    </div></div>
+  </section>
+
   <!-- O QUE MUDA -->
   <section class="secao">
     <div class="container">
       <p class="olho">O que muda</p>
       <h2>Menos retenção na nota, <span>regras novas para conferir.</span></h2>
-      <p class="lead">Com o fim do PIS e da Cofins em 31/12/2026, as retenções federais sobre serviços e fornecimentos passam a ser só de IR e CSLL. Os percentuais caem, os códigos de Darf mudam e as declarações exigidas de quem não sofre retenção também.</p>
+      <p class="lead">A IN 2.356 foi escrita para o fim do PIS e da Cofins. Com ela, as retenções federais sobre serviços e fornecimentos passam a ser só de IR e CSLL. Os percentuais caem, os códigos de Darf mudam e as declarações exigidas de quem não sofre retenção também.</p>
       <div class="grade antes-depois" style="--n:3">
         <div class="cartao">
           <p class="rotulo">Entre empresas privadas</p>
@@ -284,7 +300,7 @@ html{scroll-behavior:smooth}
           <p>Baixe o PDF abaixo. Comece pelos três ajustes que mais aparecem na virada:</p>
           <a class="botao" id="baixar" href="guia-in-2356-retencoes.pdf" download>Baixar o guia em PDF</a>
           <ol>
-            <li>Desligar a retenção de PIS e Cofins no ERP para pagamentos a partir de 01/01/2027.</li>
+            <li>Deixar pronta no ERP a saída de PIS e Cofins da retenção e confirmar a data com a contabilidade.</li>
             <li>Criar a CSLL de 1% com o código de Darf 5987.</li>
             <li>Atualizar os percentuais dos contratos com órgãos federais pelo Anexo X.</li>
           </ol>
@@ -302,7 +318,7 @@ html{scroll-behavior:smooth}
       <div style="margin-top:2rem">
         <details><summary>Quando a IN 2.356 começa a valer?</summary><p>Em 1º de janeiro de 2027 (art. 147). Ela foi assinada em 15/12/2026 e publicada no Diário Oficial da União em 16/12/2026.</p></details>
         <details><summary>A retenção de imposto de renda entre empresas muda?</summary><p>Os percentuais continuam os mesmos: 1% para limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão de obra, e 1,5% para serviços profissionais, assessoria, comissões e publicidade (art. 3º).</p></details>
-        <details><summary>O que acontece com os 4,65% de CSLL, PIS e Cofins?</summary><p>A IN SRF 459/2004 foi revogada. A partir de 2027 fica só a retenção de CSLL de 1% sobre o valor bruto da nota, recolhida com o código 5987 (arts. 6º e 7º).</p></details>
+        <details><summary>O que acontece com os 4,65% de CSLL, PIS e Cofins?</summary><p>A IN 2.356 revoga a IN SRF 459/2004 em 1º/01/2027 e prevê só a CSLL de 1% sobre o valor bruto da nota, com o código 5987 (arts. 6º e 7º). Como PIS e Cofins seguem até 28/02/2027 pela decisão do STF, falta a Receita dizer como fica a retenção em janeiro e fevereiro.</p></details>
         <details><summary>Empresa do Simples Nacional sofre retenção?</summary><p>Não, em relação às receitas próprias, desde que apresente a declaração prevista na norma ou que a fonte pagadora arquive a consulta ao Portal do Simples. A exigência se repete a cada prorrogação ou contrato novo (arts. 22 e 23).</p></details>
         <details><summary>A IN trata das notas de dezembro de 2026 pagas em 2027?</summary><p>Não há regra de transição própria no texto. O guia mostra o que conferir com a contabilidade antes do fechamento de dezembro.</p></details>
       </div>
